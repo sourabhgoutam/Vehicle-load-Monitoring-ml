@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+Flask==2.3.3
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+joblib==1.3.2
+Werkzeug==2.3.7
+=======
+Flask==2.3.3
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+joblib==1.3.2
+Werkzeug==2.3.7
+>>>>>>> 1df05ef9be008d975676b7b042be438cee164e25
+Flask-CORS==4.0.0 
